@@ -1,0 +1,2 @@
+rootProject.name = 'dependabot-junit-bom'
+include('app')

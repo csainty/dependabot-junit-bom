@@ -1,0 +1,10 @@
+version: 2
+
+updates:
+  - package-ecosystem: gradle
+    directory: "app"
+    schedule:
+      interval: weekly
+      time: "08:00"
+    cooldown:
+      default-days: 90
