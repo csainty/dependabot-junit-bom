@@ -1,0 +1,33 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://repository.apache.org/content/repositories/releases/"
+    }
+}
+
+dependencies {
+    implementation("org.apache.flink:flink-avro:1.19.0")
+    
+    testImplementation platform("org.junit:junit-bom:5.8.0")
+    testImplementation("org.junit.jupiter:junit-jupiter")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+}
+
+test {
+    useJUnitPlatform()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    // Define the main class for the application.
+    mainClass = 'com.storytel.App'
+}
