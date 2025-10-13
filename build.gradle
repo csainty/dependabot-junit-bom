@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    implementation("org.apache.flink:flink-avro:1.19.0")
+    implementation("org.apache.flink:flink-avro:2.0-preview1")
     
     testImplementation platform("org.junit:junit-bom:5.8.0")
     testImplementation("org.junit.jupiter:junit-jupiter")
